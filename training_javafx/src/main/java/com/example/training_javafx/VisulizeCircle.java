@@ -37,7 +37,8 @@ public class VisulizeCircle extends Application {
         circle2.setCenterX(500);
         circle2.setCenterY(100);
         circle2.setFill(color);
-
+        System.out.println("eprhngieogehroigerg");
+        System.out.println("penis");
         Text text = new Text("Circle Blue-Red");//зачему что тут всегда размерность идёт от верхнего левого угла(0,0)
         Text text2 = new Text("Text with CSS");
         Text text3 = new Text("vision");
@@ -50,7 +51,7 @@ public class VisulizeCircle extends Application {
         text3.setY(100);
         label.setLayoutX(400);
         label.setLayoutY(400);
-
+//        System.out.println("какашке");
         //можно делать стили так,но можно и подключая css
         text.setFill(Color.PINK);//пусть т.(0,0) это т.О
         //              тут(пометка для вопроса)
