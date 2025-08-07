@@ -27,6 +27,7 @@ public class TestMenuApp extends Application {
         // Создаем тестовую кнопку для демонстрации
         Button testButton = new Button("Тест меню");
         testButton.setOnAction(e -> showTestMenu());
+        //чо-то новый коммент для гита
 
         root.getChildren().add(testButton);
 
