@@ -29,7 +29,7 @@ public class OnMouseDraggerButton extends Application {
             }
         });
 
-
+        //коммит фор девелоп
         Scene scene = new Scene(pane,400,400);
         stage.setScene(scene);
         stage.setTitle("On Mouse Dragger Button");
