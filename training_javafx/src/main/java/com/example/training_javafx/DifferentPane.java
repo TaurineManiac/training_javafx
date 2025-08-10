@@ -72,7 +72,7 @@ public class DifferentPane extends Application {
         BorderPane pane = new BorderPane();
         pane.setCenter(Spane);
 
-        Scene scene = new Scene(pane,900,900);
+        Scene scene = new Scene(pane,1000,1000);
         stage.setScene(scene);
         stage.setTitle("Different Pane");//можно догадаться, даёт название заголовку
         stage.show();
