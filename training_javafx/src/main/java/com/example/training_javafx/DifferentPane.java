@@ -77,5 +77,7 @@ public class DifferentPane extends Application {
         stage.setTitle("Different Pane");//можно догадаться, даёт название заголовку
         stage.show();
 
+        //текст для проверки слияния
+
     }
 }
